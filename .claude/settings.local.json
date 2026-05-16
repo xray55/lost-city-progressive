@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find E:2004scapeSPlostcity254 -name *worker* -o -name *pathfind*)"
+    ]
+  }
+}
